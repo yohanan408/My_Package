@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: My_Package
+Version: 0.1
+Summary: EDSA example python package
+Home-page: https://github.com/yohanan408/My_Package
+Author: John Njuguna
+Author-email: jn263954@gmail.com
+License: MIT
+Requires-Dist: numpy
